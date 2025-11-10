@@ -31,9 +31,9 @@ O sistema integra front-end e back-end de forma simples e intuitiva, permitindo 
 
 ---
 
-## 🧪 Testes Realizados
+## 🧪 Testes do Sistema
 
-Abaixo estão documentados os tipos de testes aplicados no sistema, com seus respectivos objetivos e resultados esperados.
+A seguir estão documentados todos os **testes realizados** — incluindo **sistema**, **usuário**, **unitário** e **feature (integração)** — descrevendo seus objetivos, cenários e resultados.
 
 ---
 
@@ -76,17 +76,10 @@ Usuários relataram facilidade de navegação e clareza nas mensagens de feedbac
 
 ---
 
-### ⚙️ Testes Unitários
+### ⚙️ Testes Unitários e Feature
 
-**Objetivo:**  
-Garantir o funcionamento correto das funções e métodos principais do sistema, de forma isolada.  
-Exemplo:  
-- Verificar se a função de cálculo de preço ou validação de campos retorna o valor correto.  
-- Testar se o modelo `Produto` se comporta corretamente nas operações básicas.
+Esses testes foram criados para **verificar a integridade do código** e a **integração entre os componentes** do sistema.  
+Todos foram executados utilizando o **PHPUnit**, com o comando:
 
-**Ferramenta Utilizada:**  
-[PHPUnit](https://phpunit.de/)
-
-**Comando Executado:**  
 ```bash
 php artisan test
